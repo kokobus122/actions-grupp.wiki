@@ -1,1 +1,3 @@
-Vi valde att använda Kanban eftersom 
+Vi valde att använda Kanban eftersom projektet löper mellan 14 och den 22 december med en fast tid och rörligt omfång, eftersom att vi använder oss av kanban så slipper vi lägga dyrbar tid på utvecklingstid som inte behövs när vi kan komma direkt igång med ett kontinuerligt arbetsflöde.
+
+Våra prioriteringar kan även komma att ändras då beroende på hur svårt något är att utveckla är, och just precis därför, använder vi oss av Kanban.
