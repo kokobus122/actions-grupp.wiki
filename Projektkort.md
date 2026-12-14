@@ -1,1 +1,1 @@
-Projektkort
+Vi valde att använda Kanban eftersom 
