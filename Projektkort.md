@@ -34,6 +34,14 @@ Motivering:
  * Hur vi vill arbeta i teamet: Mobbprogrammering och små pull requests passar ett flöde där vi får ett kort i mål innan vi börjar på nästa.
 
 6. Roller
-Kanban har inga faställda roller, så vi har 2 ansvar: 
+Ansvar: 
+Prioritetsägare  = Företräder Britt-Marie, ordnar backlogg samt godkänner kort.
+Flödesansvarig = Leder dagliga möten och retron, Bevakar WIP limits.
+Utvecklingsteam = Bygger, granskar pull requests.
 
-
+7. Definition of Done
+Ett kort blir klart när:
+ * Koden är mergad till main via en pull request som minst en annan person har granskat.
+ * Github actions är grön.
+ * Alla acceptance criteria är uppfyllda.
+ * Kortet ligger i Klar.
