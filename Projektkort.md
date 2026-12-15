@@ -15,10 +15,25 @@ Syftet är att hjälpa Hårresande AB att ersätta sin kalenderbok, Excel och po
  * **Primärt** Britt-Marie samt frisörerna Ronny, Kim och Laila, som använder sig av systemet dagligen.
  * **Senare** Kunderna, som ska kunna boka själva en dag, detta ligger utanför vårat projekt.
 
-4. Mvp
+4. MVP
 De fyra första storyna i backloggen:
  1. Som Britt-Marie vill jag registrera en kund (namn, telefon, e-post) så att jag kan boka henne.
  2. Som Britt-Marie vill jag hitta en kund via namn eller telefon så att jag inte förväxlar tre Anna Andersson.
  3. Som frisör vill jag boka en kund på en ledig tid med en behandling, och att systemet stoppar dubbelbokning, så att två kunder aldrig sitter hos mig samtidigt.
  4. Som Britt-Marie vill jag se dagens bokningar (kund, frisör, behandling) så att jag slipper ringa och kontrollera.
+
+**Därefter:** registrera betalning och se vem som inte betalat. Den dras in när det finns plats i flödet.
+Varför MVP kommer först: Den löser de akuta problemen som kan komma upp, den hänger ihop som ett flöde som salongen kan använda på en vanlig dag och denna del är kort nog för att kunna bli klar på 8 dagar.
+
+5. Metod: Kanban
+Motivering:
+ * Osäkra krav och ändrade prioriteringar: Britt-Marie vet vilka problem hon har men inte exakt hur lösningen ska se ut, och hon kan ändra sig när hon ser systemet. I Kanban kan prioritetsägaren ordna om backloggen när som helst, utan att vänta på ett planeringsmöte.
+
+ * Kort tid och behov av ofta leveranser: Med åtta dagar vill vi leverera varje story så fort den är klar i stället för att samla ihop till en fast leveransgräns. Små kort och WIP limits gör att vi blir klara med lite i stället för att påbörja mycket.
+
+ * Hur vi vill arbeta i teamet: Mobbprogrammering och små pull requests passar ett flöde där vi får ett kort i mål innan vi börjar på nästa.
+
+6. Roller
+Kanban har inga faställda roller, så vi har 2 ansvar: 
+
 
