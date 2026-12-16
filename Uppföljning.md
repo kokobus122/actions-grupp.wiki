@@ -10,6 +10,10 @@ Jag bröt även ut en del av issue #5 för att MVP-korten stämmer med Projektko
 
 Jag la även till labels MVP och SENARE och sorterade om korten i Kanban Tavla så att håller det mest värdefulla först.
 
+## Början av mobbprogrammering (onsdag 16 dec)
+
+Vi gjorde klart första issuen med kundregistrering och sökfält med mobbprogrammering. Vi länkade även Vercel som en github action så att sidan publiceras varje gång något pushas till main.
+
 ## Avstämning (torsdag 17 dec)
 FYLL PÅ I SKOLAN
 
