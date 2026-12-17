@@ -45,3 +45,26 @@ Ett kort blir klart när:
  * Github actions är grön.
  * Alla acceptance criteria är uppfyllda.
  * Kortet ligger i Klar.
+
+8. Avgränsning 
+**Ingår**: Kunder, bokningar utan dubbelbokning, fast lista med behandlingar, dagens överblick, betalningsregistrering i mån av tid.
+
+**Ingår inte:** Kundernas egen bokning, riktiga betalningar och API nycklar, sms/mejl, externa databasservar, inloggning.
+
+**Antaganden:** kund identifieras via namn och telefonnummer. Öppetider är fasta.
+
+9. Tavla och WIP Limits
+**Kolumner:** Backlog -> Pågår -> Granskning -> Klar
+Kolumn:              WIP limit:
+Pågår               3 (färre än antalet personer)
+Granskning          2
+
+10. Regler för flödet
+1. Dra alltid det översta kortet i Backlog när det finns plats i Pågår. 
+2. Inget nytt påbörjas när WIP-gränsen är nådd. Hjälp till att få klart något som pågår
+3. Varje kort är en liten user story med acceptance criteria, tasks och en ansvarig.
+4. Små pull requests, granskade av minst en annan.
+5. Kort flyttas till Klar först när Definition of Done är uppfylld.
+6. Prioritetsägaren kan ordna om backloggen, men inte kort i Pågår.
+7. Kort som fastnat mer än en dag tas upp på dagliga mötet.
+8. Tavlan uppdateras direkt.
