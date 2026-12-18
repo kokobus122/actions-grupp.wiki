@@ -28,7 +28,7 @@ Vi har även hunnit fixa dubbelboknings problemet och testat det i utvecklingsmi
 
 Vi råkade från början arbeta i main och råkade sedan stasha ändringarna så det ledde till att lite av arbetet på förmiddagen igår behövde skrotas. Som tur var kom vi ihåg det mesta och kunde göra om det snabbt igen. Vi hade också glömt att lägga en approve limit i branch protectionen som ledde till att man kunde pusha ändringar till main direkt utan att någon behövde approva det.
 
-Som förbättring vill vi testa att implementera en funktion som stödjer bokningar för flera behandlingar åt gången. Om koden efter en gemensam granskning verkar rimlig implementerar vi det.
+Som förbättring vill vi testa att implementera en funktion som stödjer bokningar för flera behandlingar åt gången. Om koden efter en gemensam granskning verkar rimlig implementerar vi det. React router skulle även vara en sak som vi prioriterar efter nästa MVP funktion då det förenklar användarupplevelsen kring navigationen.
 
 Kanban framöver:
 Vi valde att behålla vår WIP limit vid 1 eftersom vi mobbprogrammerar och inte har så många kravkort totalt
