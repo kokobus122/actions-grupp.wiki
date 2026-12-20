@@ -17,10 +17,10 @@ Syftet är att hjälpa Hårresande AB att ersätta sin kalenderbok, Excel och po
 
 4. MVP
 De fyra första storyna i backloggen:
- 1. Som Britt-Marie vill jag registrera en kund (namn, telefon, e-post) så att jag kan boka henne.
- 2. Som Britt-Marie vill jag hitta en kund via namn eller telefon så att jag inte förväxlar tre Anna Andersson.
- 3. Som frisör vill jag boka en kund på en ledig tid med en behandling, och att systemet stoppar dubbelbokning, så att två kunder aldrig sitter hos mig samtidigt.
- 4. Som Britt-Marie vill jag se dagens bokningar (kund, frisör, behandling) så att jag slipper ringa och kontrollera.
+ * Som Britt-Marie vill jag registrera en kund (namn, telefon, e-post) så att jag kan boka henne.
+ * Som Britt-Marie vill jag hitta en kund via namn eller telefon så att jag inte förväxlar tre Anna Andersson.
+ * Som frisör vill jag boka en kund på en ledig tid med en behandling, och att systemet stoppar dubbelbokning, så att två kunder aldrig sitter hos mig samtidigt.
+ * Som Britt-Marie vill jag se dagens bokningar (kund, frisör, behandling) så att jag slipper ringa och kontrollera.
 
 **Därefter:** registrera betalning och se vem som inte betalat. Den dras in när det finns plats i flödet.
 Varför MVP kommer först: Den löser de akuta problemen som kan komma upp, den hänger ihop som ett flöde som salongen kan använda på en vanlig dag och denna del är kort nog för att kunna bli klar på 8 dagar.
@@ -60,11 +60,11 @@ Pågår               3 (färre än antalet personer)
 Granskning          2
 
 10. Regler för flödet
-1. Dra alltid det översta kortet i Backlog när det finns plats i Pågår. 
-2. Inget nytt påbörjas när WIP-gränsen är nådd. Hjälp till att få klart något som pågår
-3. Varje kort är en liten user story med acceptance criteria, tasks och en ansvarig.
-4. Små pull requests, granskade av minst en annan.
-5. Kort flyttas till Klar först när Definition of Done är uppfylld.
-6. Prioritetsägaren kan ordna om backloggen, men inte kort i Pågår.
-7. Kort som fastnat mer än en dag tas upp på dagliga mötet.
-8. Tavlan uppdateras direkt.
+* Dra alltid det översta kortet i Backlog när det finns plats i Pågår. 
+* Inget nytt påbörjas när WIP-gränsen är nådd. Hjälp till att få klart något som pågår
+* Varje kort är en liten user story med acceptance criteria, tasks och en ansvarig.
+* Små pull requests, granskade av minst en annan.
+* Kort flyttas till Klar först när Definition of Done är uppfylld.
+* Prioritetsägaren kan ordna om backloggen, men inte kort i Pågår.
+* Kort som fastnat mer än en dag tas upp på dagliga mötet.
+* Tavlan uppdateras direkt.
