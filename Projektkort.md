@@ -61,7 +61,7 @@ Granskning          2
 
 10. Regler för flödet
 * Dra alltid det översta kortet i Backlog när det finns plats i Pågår. 
-* Inget nytt påbörjas när WIP-gränsen är nådd. Hjälp till att få klart något som pågår
+* Inget nytt påbörjas när WIP gränsen är nådd. Hjälp till att få klart något som pågår
 * Varje kort är en liten user story med acceptance criteria, tasks och en ansvarig.
 * Små pull requests, granskade av minst en annan.
 * Kort flyttas till Klar först när Definition of Done är uppfylld.
