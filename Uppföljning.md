@@ -58,8 +58,8 @@ Vi nämnde att vi ville implementera en funktion som tillåter kunden att boka f
 Vi ville även implementera en react router som nästa MVP funktion. Det tillåter oss att separera innehållet till flera flikar och det var även något som vi hann implementera i tid. Vi såg till att prioritera om tavlan och gjorde klart den direkt efter demon.
 
 ### Plus: vad fungerade bra?
-
 - Bra kommunikation och samarbete
+
 Gruppen upplevde att alla förstod varann och man kunde fråga varann om något inte var tydligt. Alla tog sitt egna ansvar och bidrog till gruppen utan negativa reaktioner.
 
 - Kanban tavlan
@@ -89,7 +89,6 @@ Scrum hade fungerat för detta projekt men vi kände att Kanban var det bättre 
 - Tydlig PR granskning
 
 Till nästa gång vill vi se till att införa tydliga regler för hur pull requests granskas. Dock så hade vi actions som checkade commitsen men det kan hjälpa för större projekt.
-
 - Testning
 
 Vi vill ha tydliga steg för hur man testar sidan innan man godkänner pull requesten. Det kunde även funnits mer tester under produktionen, som t.ex Jest som är ett test ramverk för JavaScript/React. Den tillåter en att skriva små tester som kan automatiseras under testmiljön.
