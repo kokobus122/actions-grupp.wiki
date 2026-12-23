@@ -33,7 +33,7 @@ Som förbättring vill vi testa att implementera en funktion som stödjer boknin
 Kanban framöver:
 Vi valde att behålla vår WIP limit vid 1 eftersom vi mobbprogrammerar och inte har så många kravkort totalt
 
-## Avslutande retro (22 dec)
+## Avslutande retro (23 dec)
 
 **Datum:** 2026-12-23\
 **Med:** Amar, Christofer, Radin, Samuel, Mattias
